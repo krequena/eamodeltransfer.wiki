@@ -26,6 +26,8 @@ This provides several advantages:
 * Easy usage - it's just a Maven reference.
 * JDBC-agnostic, so any JDBC driver can be used.
 
+Take a look at the [documentation](https://github.com/krequena/eamodeltransfer/wiki/Documentation-and-Usage) for usage explanation and examples.
+
 ## Maven dependency
 This library is published in [Sonatype's Maven Central Repository](https://search.maven.org/search?q=a:modeltransfer), and can be imported to your project by using the following dependency reference:
 ```
