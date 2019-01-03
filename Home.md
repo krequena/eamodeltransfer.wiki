@@ -26,7 +26,7 @@ This provides several advantages:
 * Easy usage - it's just a Maven reference.
 * JDBC-agnostic, so any JDBC driver can be used.
 
-## Maven dependency.
+## Maven dependency
 This library is published in [Sonatype's Maven Central Repository](https://search.maven.org/search?q=a:modeltransfer), and can be imported to your project by using the following dependency reference:
 ```
 <dependency>
@@ -37,16 +37,16 @@ This library is published in [Sonatype's Maven Central Repository](https://searc
 ```
 
 
-## Changelog.
+## Changelog
 
-### Version 1.0 - January 3rd, 2019.
+### Version 1.0 - January 3rd, 2019
 * Fix: Logging system changed to SLF4J.
 * Fix: Remove unused SQLServer JDBC driver dependency an reference.
 
-### Version 0.9 - November 16th, 2018.
+### Version 0.9 - November 16th, 2018
 * Fix: EAP files are left no longer open.
 
-### Version 0.1 - November 15th, 2018.
+### Version 0.1 - November 15th, 2018
 * Initial release to test integration.
 
 
