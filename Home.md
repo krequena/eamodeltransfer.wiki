@@ -53,4 +53,7 @@ This library is published in [Sonatype's Maven Central Repository](https://searc
 
 
 ***
+### Disclaimer
+
+The vendors cited in this project are named only to maintain context.
 _Sparx Systems references from this project are trademarks of Sparx Systems Pty Ltd. Check https://sparxsystems.com/legal.html for more information._
