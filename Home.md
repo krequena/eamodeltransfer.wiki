@@ -34,7 +34,7 @@ This library is published in [Sonatype's Maven Central Repository](https://searc
 <dependency>
   <groupId>pro.requena.ea</groupId>
   <artifactId>modeltransfer</artifactId>
-  <version>0.9</version>
+  <version>1.0</version>
 </dependency>
 ```
 
