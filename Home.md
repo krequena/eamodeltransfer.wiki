@@ -28,11 +28,13 @@ This provides several advantages:
 
 ## Maven dependency.
 This library is published in [Sonatype's Maven Central Repository](https://search.maven.org/search?q=a:modeltransfer), and can be imported to your project by using the following dependency reference:
-`<dependency>
+```
+<dependency>
   <groupId>pro.requena.ea</groupId>
   <artifactId>modeltransfer</artifactId>
   <version>0.9</version>
-</dependency>`
+</dependency>
+```
 
 
 ## Changelog.
