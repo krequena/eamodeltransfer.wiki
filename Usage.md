@@ -1,5 +1,3 @@
-# Usage
-
 After importing the library in a Java project, it can easily be used as follows:
 ``` 
     import pro.requena.ea.modeltransfer.ModelTransfer;
