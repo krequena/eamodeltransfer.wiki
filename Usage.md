@@ -1,4 +1,4 @@
-## Usage
+# Usage
 
 After importing the library in a Java project, it can easily be used as follows:
 ``` 
